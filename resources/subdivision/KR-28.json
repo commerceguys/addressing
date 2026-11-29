@@ -9,32 +9,35 @@
 		"Ganghwa-gun": {
 			"local_name": "강화군"
 		},
+		"Geomdan-gu": {
+			"local_name": "검단구"
+		},
 		"Gyeyang-gu": {
 			"local_name": "계양구"
-		},
-		"Nam-gu": {
-			"local_name": "남구"
 		},
 		"Namdong-gu": {
 			"local_name": "남동구"
 		},
-		"Dong-gu": {
-			"local_name": "동구"
+		"Michuhol-gu": {
+			"local_name": "미추홀구"
 		},
 		"Bupyeong-gu": {
 			"local_name": "부평구"
 		},
-		"Seo-gu": {
-			"local_name": "서구"
+		"Seohae-gu": {
+			"local_name": "서해구"
 		},
 		"Yeonsu-gu": {
 			"local_name": "연수구"
 		},
+		"Yeongjong-gu": {
+			"local_name": "영종구"
+		},
 		"Ongjin-gun": {
 			"local_name": "옹진군"
 		},
-		"Jung-gu": {
-			"local_name": "중구"
+		"Jemulpo-gu": {
+			"local_name": "제물포구"
 		}
 	}
 }
