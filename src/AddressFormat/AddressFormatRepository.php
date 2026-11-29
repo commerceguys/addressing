@@ -1215,6 +1215,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'administrative_area_type' => 'state',
                 'postal_code_type' => 'zip',
                 'postal_code_pattern' => '(969(?:39|40))(?:[ \-](\d{4}))?',
+                'subdivision_data_fields' => ['administrativeArea'],
             ],
             'PY' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality, %administrativeArea",
