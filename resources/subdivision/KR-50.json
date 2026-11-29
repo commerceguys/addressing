@@ -36,6 +36,9 @@
 		"Bugang-myeon": {
 			"local_name": "부강면"
 		},
+		"Sanul-dong": {
+			"local_name": "산울동"
+		},
 		"Saerom-dong": {
 			"local_name": "새롬동"
 		},
@@ -48,7 +51,7 @@
 		"Areum-dong": {
 			"local_name": "아름동"
 		},
-		"Ujin-dong": {
+		"Eojin-dong": {
 			"local_name": "어진동"
 		},
 		"Yeongi-myeon": {
@@ -77,6 +80,9 @@
 		},
 		"Hansol-dong": {
 			"local_name": "한솔동"
+		},
+		"Haemil-dong": {
+			"local_name": "해밀동"
 		}
 	}
 }
