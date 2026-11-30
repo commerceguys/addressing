@@ -416,7 +416,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'required_fields' => [
                     'addressLine1', 'locality', 'administrativeArea',
                 ],
-                'postal_code_pattern' => '\d{5}',
+                'postal_code_pattern' => '\d{7}|\d{5}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
             'EH' => [
@@ -834,7 +834,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                     'addressLine1', 'locality', 'postalCode',
                 ],
                 'administrative_area_type' => 'region',
-                'postal_code_pattern' => '\d{6}|[A-Z0-9]{7}',
+                'postal_code_pattern' => '[A-Z]\d{2}[A-Z0-9]{4}|\d{6}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
             'LA' => [
@@ -1079,7 +1079,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'required_fields' => [
                     'addressLine1', 'locality', 'postalCode',
                 ],
-                'postal_code_pattern' => '\d{4} ?[A-Z]{2}',
+                'postal_code_pattern' => '[1-9]\d{3} ?(?:[A-RT-Z][A-Z]|S[BCE-RT-Z])',
             ],
             'NO' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",
@@ -1222,7 +1222,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea',
                 ],
-                'postal_code_pattern' => '\d{4}',
+                'postal_code_pattern' => '\d{6}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
             'QA' => [
@@ -1376,7 +1376,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea', 'postalCode',
                 ],
-                'postal_code_pattern' => 'CP [1-3][1-7][0-2]\d',
+                'postal_code_pattern' => '(?:CP )?[1-3][1-7][0-2]\d',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
             'SY' => [
