@@ -1241,14 +1241,16 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'postal_code_pattern' => '9[78]4\d{2}',
             ],
             'RO' => [
-                'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",
+                'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality\n%administrativeArea",
                 'required_fields' => [
                     'addressLine1', 'locality', 'postalCode',
                 ],
                 'uppercase_fields' => [
                     'addressLine1', 'addressLine2', 'addressLine3', 'locality',
                 ],
+                'administrative_area_type' => 'county',
                 'postal_code_pattern' => '\d{6}',
+                'subdivision_data_fields' => ['administrativeArea'],
             ],
             'RS' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",

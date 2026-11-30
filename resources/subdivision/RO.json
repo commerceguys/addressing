@@ -1,0 +1,131 @@
+{
+	"country_code": "RO",
+	"subdivisions": {
+		"AB": {
+			"name": "Alba"
+		},
+		"AR": {
+			"name": "Arad"
+		},
+		"AG": {
+			"name": "Argeș"
+		},
+		"BC": {
+			"name": "Bacău"
+		},
+		"BH": {
+			"name": "Bihor"
+		},
+		"BN": {
+			"name": "Bistrița-Năsăud"
+		},
+		"BT": {
+			"name": "Botoșani"
+		},
+		"BV": {
+			"name": "Brașov"
+		},
+		"BR": {
+			"name": "Brăila"
+		},
+		"B": {
+			"name": "București"
+		},
+		"BZ": {
+			"name": "Buzău"
+		},
+		"CS": {
+			"name": "Caraș-Severin"
+		},
+		"CL": {
+			"name": "Călărași"
+		},
+		"CJ": {
+			"name": "Cluj"
+		},
+		"CT": {
+			"name": "Constanța"
+		},
+		"CV": {
+			"name": "Covasna"
+		},
+		"DB": {
+			"name": "Dâmbovița"
+		},
+		"DJ": {
+			"name": "Dolj"
+		},
+		"GL": {
+			"name": "Galați"
+		},
+		"GR": {
+			"name": "Giurgiu"
+		},
+		"GJ": {
+			"name": "Gorj"
+		},
+		"HR": {
+			"name": "Harghita"
+		},
+		"HD": {
+			"name": "Hunedoara"
+		},
+		"IL": {
+			"name": "Ialomița"
+		},
+		"IS": {
+			"name": "Iași"
+		},
+		"IF": {
+			"name": "Ilfov"
+		},
+		"MM": {
+			"name": "Maramureș"
+		},
+		"MH": {
+			"name": "Mehedinți"
+		},
+		"MS": {
+			"name": "Mureș"
+		},
+		"NT": {
+			"name": "Neamț"
+		},
+		"OT": {
+			"name": "Olt"
+		},
+		"PH": {
+			"name": "Prahova"
+		},
+		"SM": {
+			"name": "Satu Mare"
+		},
+		"SJ": {
+			"name": "Sălaj"
+		},
+		"SB": {
+			"name": "Sibiu"
+		},
+		"SV": {
+			"name": "Suceava"
+		},
+		"TR": {
+			"name": "Teleorman"
+		},
+		"TM": {
+			"name": "Timiș"
+		},
+		"TL": {
+			"name": "Tulcea"
+		},
+		"VS": {
+			"name": "Vaslui"
+		},
+		"VL": {
+			"name": "Vâlcea"
+		},
+		"VN": {
+			"name": "Vrancea"
+		}
+	}
+}
