@@ -20,22 +20,11 @@ class SubdivisionUpdater
      */
     public static function updateValue(string $countryCode, string $value): string
     {
-        // A list of all country codes defined in getUpdateMap(), duplicated here
-        // to avoid retrieving the entire map for countries that don't need it.
-        $countryCodes = [
-            'AD', 'AE', 'AM', 'AR', 'BR', 'BS', 'CL', 'CN', 'CU', 'EG', 'ES',
-            'ID', 'IE', 'IN', 'IR', 'JM', 'JP', 'KN', 'KP', 'KR', 'MX', 'MY',
-            'MZ', 'NG', 'NI', 'NR', 'PE', 'PH', 'RU', 'SR', 'SV', 'TH', 'TR',
-            'TV', 'TW', 'UA', 'UY', 'VE', 'VN',
-        ];
-        if (in_array($countryCode, $countryCodes) && strlen($value) >= 2) {
-            $map = self::getUpdateMap();
-            if (isset($map[$countryCode][$value])) {
-                return $map[$countryCode][$value];
-            }
+        if (strlen($value) < 2) {
+            return $value;
         }
 
-        return $value;
+        return self::getUpdateMap()[$countryCode][$value] ?? $value;
     }
 
     /**
@@ -1408,7 +1397,6 @@ class SubdivisionUpdater
               '21' => '38',
               '07' => '08',
               '49' => '86',
-              // Provinces merged into others in v2.2.5.
               '43' => '79',
               '55' => '96',
               '54' => '24',

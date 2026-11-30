@@ -24,16 +24,4 @@ final class SubdivisionUpdaterTest extends TestCase
         $this->assertEquals('01', SubdivisionUpdater::updateValue('JP', 'Hokkaido'));
         $this->assertEquals('Assú', SubdivisionUpdater::updateValue('BR', 'Açu'));
     }
-
-    /**
-     * @covers ::updateValue
-     * @covers ::getUpdateMap
-     */
-    public function testEveryMappedCountryIsUpdated(): void
-    {
-        foreach (SubdivisionUpdater::getUpdateMap() as $countryCode => $map) {
-            $oldValue = (string) array_key_first($map);
-            $this->assertEquals($map[$oldValue], SubdivisionUpdater::updateValue($countryCode, $oldValue), $countryCode);
-        }
-    }
 }
