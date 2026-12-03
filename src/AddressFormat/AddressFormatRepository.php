@@ -1457,6 +1457,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                     'addressLine1', 'locality', 'administrativeArea', 'postalCode',
                 ],
                 'administrative_area_type' => 'county',
+                'locality_type' => 'district',
                 'postal_code_pattern' => '\d{3}(?:\d{2,3})?',
                 'subdivision_data_fields' => ['administrativeArea', 'locality'],
             ],
