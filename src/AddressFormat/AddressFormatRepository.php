@@ -1062,7 +1062,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
             'NG' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%dependentLocality\n%locality %postalCode\n%administrativeArea",
                 'uppercase_fields' => [
-                    'locality', 'administrativeArea',
+                    'locality', 'administrativeArea', 'postalCode',
                 ],
                 'administrative_area_type' => 'state',
                 'postal_code_pattern' => '\d{6}|[A-Z]{2}[ -]?(?:0[1-9]|[1-9]\d)[ -]?[A-Z0-9]{3}[ -]?[A-Z]{2}[ -]?(?:0[1-9]|[1-9]\d)',
