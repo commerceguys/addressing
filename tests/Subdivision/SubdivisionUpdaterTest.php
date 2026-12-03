@@ -23,5 +23,7 @@ final class SubdivisionUpdaterTest extends TestCase
         // Mapping.
         $this->assertEquals('01', SubdivisionUpdater::updateValue('JP', 'Hokkaido'));
         $this->assertEquals('Assú', SubdivisionUpdater::updateValue('BR', 'Açu'));
+        // Old ID reused for a different province.
+        $this->assertEquals('01', SubdivisionUpdater::updateValue('VN', '01'));
     }
 }
