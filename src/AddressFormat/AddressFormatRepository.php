@@ -1227,6 +1227,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea',
                 ],
+                'administrative_area_type' => 'department',
                 'postal_code_pattern' => '\d{6}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
@@ -1363,6 +1364,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'addressLine1', 'addressLine2', 'addressLine3', 'locality', 'administrativeArea',
                 ],
+                'administrative_area_type' => 'region',
                 'postal_code_pattern' => '[A-Z]{2} ?\d{5}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
@@ -1371,6 +1373,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'addressLine1', 'addressLine2', 'addressLine3', 'administrativeArea',
                 ],
+                'administrative_area_type' => 'district',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
             'SV' => [
@@ -1381,6 +1384,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea', 'postalCode',
                 ],
+                'administrative_area_type' => 'department',
                 'postal_code_pattern' => '(?:CP )?[1-3][1-7][0-2]\d',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
@@ -1506,6 +1510,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea',
                 ],
+                'administrative_area_type' => 'department',
                 'postal_code_pattern' => '\d{5}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
