@@ -325,11 +325,12 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'subdivision_data_fields' => ['administrativeArea', 'locality', 'dependentLocality'],
             ],
             'CO' => [
-                'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%locality, %administrativeArea, %postalCode",
+                'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%dependentLocality\n%locality, %administrativeArea, %postalCode",
                 'required_fields' => [
                     'addressLine1', 'locality', 'administrativeArea',
                 ],
                 'administrative_area_type' => 'department',
+                'dependent_locality_type' => 'neighborhood',
                 'postal_code_pattern' => '\d{6}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
