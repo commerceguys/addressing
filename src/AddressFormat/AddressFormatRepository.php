@@ -1423,6 +1423,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'administrativeArea',
                 ],
+                'locality_type' => 'district',
                 'postal_code_pattern' => '\d{5}',
                 'subdivision_data_fields' => ['administrativeArea'],
             ],
