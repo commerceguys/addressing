@@ -372,7 +372,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'required_fields' => [
                     'addressLine1', 'locality', 'postalCode',
                 ],
-                'postal_code_pattern' => '\d{3} ?\d{2}',
+                'postal_code_pattern' => '[1-7]\d{2} ?\d{2}',
             ],
             'DE' => [
                 'format' => "%organization\n%givenName %familyName\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",
@@ -1344,7 +1344,7 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'required_fields' => [
                     'addressLine1', 'locality', 'postalCode',
                 ],
-                'postal_code_pattern' => '\d{3} ?\d{2}',
+                'postal_code_pattern' => '[089]\d{2} ?\d{2}',
             ],
             'SM' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",
