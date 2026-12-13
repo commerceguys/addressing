@@ -1521,7 +1521,9 @@ class AddressFormatRepository implements AddressFormatRepositoryInterface
                 'uppercase_fields' => [
                     'locality', 'administrativeArea',
                 ],
+                'administrative_area_type' => 'region',
                 'postal_code_pattern' => '\d{6}',
+                'subdivision_data_fields' => ['administrativeArea'],
             ],
             'VA' => [
                 'format' => "%givenName %familyName\n%organization\n%addressLine1\n%addressLine2\n%addressLine3\n%postalCode %locality",

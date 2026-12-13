@@ -1,0 +1,47 @@
+{
+	"country_code": "UZ",
+	"subdivisions": {
+		"AN": {
+			"name": "Andijon"
+		},
+		"BU": {
+			"name": "Buxoro"
+		},
+		"FA": {
+			"name": "Farg‘ona"
+		},
+		"JI": {
+			"name": "Jizzax"
+		},
+		"NG": {
+			"name": "Namangan"
+		},
+		"NW": {
+			"name": "Navoiy"
+		},
+		"QA": {
+			"name": "Qashqadaryo"
+		},
+		"QR": {
+			"name": "Qoraqalpog‘iston Respublikasi"
+		},
+		"SA": {
+			"name": "Samarqand"
+		},
+		"SI": {
+			"name": "Sirdaryo"
+		},
+		"SU": {
+			"name": "Surxondaryo"
+		},
+		"TK": {
+			"name": "Toshkent"
+		},
+		"TO": {
+			"name": "Toshkent viloyati"
+		},
+		"XO": {
+			"name": "Xorazm"
+		}
+	}
+}
