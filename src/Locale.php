@@ -298,6 +298,7 @@ final class Locale
     public static function resolve(array $availableLocales, string $locale, ?string $fallbackLocale = null): string
     {
         $locale = self::canonicalize($locale);
+        $fallbackLocale = self::canonicalize($fallbackLocale);
         $resolvedLocale = null;
         foreach (self::getCandidates($locale, $fallbackLocale) as $candidate) {
             if (in_array($candidate, $availableLocales)) {
