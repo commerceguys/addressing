@@ -88,7 +88,7 @@ class PostalLabelFormatter extends DefaultFormatter implements PostalLabelFormat
             // destination to be added in an internationally known language.
             $country = $view['country']['value'];
             $englishCountries = $this->countryRepository->getList('en');
-            $englishCountry = $englishCountries[$address->getCountryCode()];
+            $englishCountry = $englishCountries[$address->getCountryCode()] ?? $address->getCountryCode();
             if ($country != $englishCountry) {
                 $country .= ' - ' . $englishCountry;
             }

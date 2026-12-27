@@ -150,6 +150,26 @@ final class PostalLabelFormatterTest extends TestCase
     }
 
     /**
+     * @covers \CommerceGuys\Addressing\Formatter\PostalLabelFormatter
+     */
+    public function testUnknownCountryCode(): void
+    {
+        $address = new Address();
+        $address = $address
+            ->withCountryCode('XX')
+            ->withLocality('Springfield')
+            ->withAddressLine1('742 Evergreen Terrace');
+
+        $expectedLines = [
+            '742 Evergreen Terrace',
+            'SPRINGFIELD',
+            'XX',
+        ];
+        $formattedAddress = $this->formatter->format($address, ['origin_country' => 'US']);
+        $this->assertFormattedAddress($expectedLines, $formattedAddress);
+    }
+
+    /**
      * Asserts that the formatted address is valid.
      *
      * @param array  $expectedLines
