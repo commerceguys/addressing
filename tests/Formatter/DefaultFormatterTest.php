@@ -213,6 +213,46 @@ final class DefaultFormatterTest extends TestCase
     /**
      * @covers \CommerceGuys\Addressing\Formatter\DefaultFormatter
      */
+    public function testThailandAddress(): void
+    {
+        $address = new Address();
+        $address = $address
+            ->withCountryCode('TH')
+            ->withAdministrativeArea('10')
+            ->withLocality('เขตคลองเตย')
+            ->withDependentLocality('แขวงคลองเตย')
+            ->withAddressLine1('123 ถนนสุขุมวิท')
+            ->withPostalCode('10110')
+            ->withGivenName('สมชาย')
+            ->withFamilyName('ใจดี');
+
+        $expectedTextLines = [
+            'สมชาย ใจดี',
+            '123 ถนนสุขุมวิท',
+            'แขวงคลองเตย, เขตคลองเตย',
+            'Bangkok 10110',
+            'Thailand',
+        ];
+        $textAddress = $this->formatter->format($address, ['html' => false]);
+        $this->assertFormattedAddress($expectedTextLines, $textAddress);
+
+        $expectedTextLines = [
+            'สมชาย ใจดี',
+            '123 ถนนสุขุมวิท',
+            'แขวงคลองเตย เขตคลองเตย',
+            'กรุงเทพมหานคร 10110',
+            'ไทย',
+        ];
+        $textAddress = $this->formatter->format($address->withLocale('th'), [
+            'locale' => 'th',
+            'html' => false,
+        ]);
+        $this->assertFormattedAddress($expectedTextLines, $textAddress);
+    }
+
+    /**
+     * @covers \CommerceGuys\Addressing\Formatter\DefaultFormatter
+     */
     public function testColombiaIncompleteAddress(): void
     {
         // Colombia separates the locality, department, and postal code with

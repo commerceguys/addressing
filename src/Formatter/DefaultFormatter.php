@@ -81,7 +81,10 @@ class DefaultFormatter implements FormatterInterface
         // Add the country to the bottom or the top of the format string,
         // depending on whether the format is minor-to-major or major-to-minor.
         if (Locale::matchCandidates($addressFormat->getLocale(), $address->getLocale())) {
-            $formatString = '%country' . "\n" . $addressFormat->getLocalFormat();
+            $formatString = $addressFormat->getLocalFormat() ?? '';
+            $formatString = $this->isMajorToMinor($formatString)
+                ? '%country' . "\n" . $formatString
+                : $formatString . "\n" . '%country';
         } else {
             $formatString = $addressFormat->getFormat() . "\n" . '%country';
         }
@@ -106,6 +109,18 @@ class DefaultFormatter implements FormatterInterface
         }
 
         return $output;
+    }
+
+    /**
+     * Determines whether a local format places the locality before the street.
+     */
+    protected function isMajorToMinor(string $formatString): bool
+    {
+        $localityPosition = strpos($formatString, '%locality');
+        $addressLinePosition = strpos($formatString, '%addressLine1');
+
+        // Preserve country-first placement when either field is missing.
+        return $localityPosition === false || $addressLinePosition === false || $localityPosition < $addressLinePosition;
     }
 
     /**
