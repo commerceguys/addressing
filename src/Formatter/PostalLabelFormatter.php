@@ -75,9 +75,9 @@ class PostalLabelFormatter extends DefaultFormatter implements PostalLabelFormat
         }
         // Handle international mailing.
         if ($address->getCountryCode() !== $options['origin_country']) {
-            // Prefix the postal code.
+            // Prefix the postal code, unless it is empty.
             $field = AddressField::POSTAL_CODE;
-            if (isset($view[$field])) {
+            if (!empty($view[$field]['value'])) {
                 $view[$field]['value'] = $addressFormat->getPostalCodePrefix() . $view[$field]['value'];
             }
 

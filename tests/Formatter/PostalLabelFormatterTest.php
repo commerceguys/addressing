@@ -152,6 +152,26 @@ final class PostalLabelFormatterTest extends TestCase
     /**
      * @covers \CommerceGuys\Addressing\Formatter\PostalLabelFormatter
      */
+    public function testPostPrefixWithoutPostalCode(): void
+    {
+        // The postal code is optional in Haiti.
+        $address = new Address();
+        $address = $address
+            ->withCountryCode('HT')
+            ->withLocality('Port-au-Prince');
+
+        // The prefix shouldn't be added when there is no postal code.
+        $expectedLines = [
+            'PORT-AU-PRINCE',
+            'HAITI',
+        ];
+        $formattedAddress = $this->formatter->format($address, ['origin_country' => 'FR']);
+        $this->assertFormattedAddress($expectedLines, $formattedAddress);
+    }
+
+    /**
+     * @covers \CommerceGuys\Addressing\Formatter\PostalLabelFormatter
+     */
     public function testUnknownCountryCode(): void
     {
         $address = new Address();
