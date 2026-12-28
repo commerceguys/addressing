@@ -51,6 +51,12 @@ final class LocaleTest extends TestCase
 
         $locale = Locale::resolve($availableLocales, 'de', 'en');
         $this->assertEquals('en', $locale);
+
+        $locale = Locale::resolve($availableLocales, 'de', 'en_US');
+        $this->assertEquals('en', $locale);
+
+        $locale = Locale::resolve($availableLocales, 'de', 'BS_cyrl');
+        $this->assertEquals('bs-Cyrl', $locale);
     }
 
     /**
